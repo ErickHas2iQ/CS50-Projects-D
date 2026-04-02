@@ -26,6 +26,11 @@ int main()
 	}else
 	printf("Tie!");
 	
+	for(int i =0;i<2;i++)
+	{
+		free(*(p_word+i));
+	}
+
 return True;
 
 }
